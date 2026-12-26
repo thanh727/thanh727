@@ -22,10 +22,6 @@ SciRIC brings together open-source tools I use with Codex for research and scien
 
 ## Independent projects
 
-**[PyMOL AI Copilot](https://github.com/thanh727/pymol_copilot)**
-
-Explore molecular structures in PyMOL on macOS using English or Vietnamese. Inspect ligand contacts, compare structures and export the commands as a reusable PyMOL script.
-
 **[Secondary School Lecture Slide](https://github.com/thanh727/secondary-school-lecture-slide-public)** · Tài liệu tiếng Việt  
 A Codex plugin for lower secondary school teachers in Vietnam. Plan lessons across class periods, create editable PowerPoint slides and review them before teaching.
 
