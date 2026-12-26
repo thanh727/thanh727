@@ -1,86 +1,34 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="Decode complexity. Build for impact. Computational Biology / AI / Research Tools" width="100%" />
+<img src="assets/banner.svg" alt="Thanh Trung Nguyen, PhD — Computational biology, genomics and AI" width="100%" />
 
-  <h1>Hi, I'm Thanh Trung Nguyen 👋</h1>
-  <p><strong>PhD · Computational biologist · Research software builder</strong></p>
-  <p>
-    I connect <strong>genomics, protein biology, machine learning and software engineering</strong><br/>
-    to translate complex biological data into practical research tools.
-  </p>
-  <p>
-    <a href="https://genomessages.com/">🌐 Genome Messages</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/thanh727">💻 GitHub: @thanh727</a>
-  </p>
-</div>
+# Thanh Trung Nguyen, PhD
 
----
+I’m a computational biologist with a background in molecular and cell biology. I study how genetic variation shapes pathogen biology and build tools for tasks I encounter in my research, from inspecting protein structures to preparing figures and manuscripts.
 
-### 🔬 About my work
+## SciRIC · Scientific Research and Innovation Center
 
-I hold a PhD in molecular and cell biology. My background spans **structural biology**, **pathogen population genomics**, **molecular microbiology** and **data science**. I combine experimental research with computational methods to investigate biological mechanisms and develop reproducible, deployable solutions.
+SciRIC brings together open-source tools I use with Codex for research and scientific communication. You can install individual tools or use Unified Core to set them up together.
 
-- **Discover** — Genomic diversity, pathogen adaptation and genotype–phenotype relationships.
-- **Model** — Protein structure–function relationships, machine learning and biological interpretation.
-- **Translate** — Molecular diagnostics, vaccine-antigen discovery and scientific software.
+**[Explore the SciRIC Open Beta directory](https://github.com/thanh727/sciric-open-beta)** for downloads, checksums and platform support.
 
-### 🧬 Research interests
+| Package | What you can do |
+| --- | --- |
+| [Bioinformatics Software Studio (BSS)](https://github.com/thanh727/bioinformatics-software-studio-open-beta) | Build and test bioinformatics software and track changes across projects. |
+| [Editorial Board (EB)](https://github.com/thanh727/editorial-board) | Revise a manuscript with one editor or compare feedback from several editorial roles. |
+| [Academic Presentation Studio (APS)](https://github.com/thanh727/academic-presentation-studio-open-beta) | Turn research results into editable PowerPoint slides with figures linked to their source data. |
+| [Codex Resource Optimizer (CRO)](https://github.com/thanh727/codex-resource-optimizer) | Extract relevant passages from long logs and monitor local resource use. |
+| [Continuous Evolution Engine (CEE)](https://github.com/thanh727/continuous-evolution-engine-open-beta) | Reuse verified lessons from earlier work and build Codex skills and plugins. |
+| [SciRIC Unified Core](https://github.com/thanh727/sciric-core) | Install and manage the collection in a dedicated local Codex profile. |
+| [SciRIC Control Panel](https://github.com/thanh727/sciric-control-panel) | Configure modules and diagnose setup issues in a Mac app built from source on Apple Silicon. |
 
-My research sits at the intersection of experimental and computational biology:
+## Independent projects
 
-| Focus area | What I explore |
-| :--- | :--- |
-| **Genomics & One Health** | Pathogen population genomics, antimicrobial resistance and zoonotic infections |
-| **Protein biology & AI** | Protein structure–function relationships, sequence analysis and interpretable machine learning |
-| **Molecular diagnostics** | Assay development, scientific workflows and translational research |
-| **Data science** | Reproducible analysis, statistical modeling and epidemiological visualization |
+**[PyMOL AI Copilot](https://github.com/thanh727/pymol_copilot)**
 
-### 🚀 Featured public project — PyMOL AI Copilot
+Explore molecular structures in PyMOL on macOS using English or Vietnamese. Inspect ligand contacts, compare structures and export the commands as a reusable PyMOL script.
 
-**[PyMOL AI Copilot](https://github.com/thanh727/pymol_copilot)** is a **local-first AI assistant for PyMOL**, built to make molecular structure visualization and analysis more accessible through natural-language instructions.
+**[Secondary School Lecture Slide](https://github.com/thanh727/secondary-school-lecture-slide-public)** · Tài liệu tiếng Việt  
+A Codex plugin for lower secondary school teachers in Vietnam. Plan lessons across class periods, create editable PowerPoint slides and review them before teaching.
 
-Developed for structural biologists, computational chemists and molecular researchers, it brings an agentic workflow directly into PyMOL rather than requiring users to manually compose every command.
+## Collaborate
 
-- **Natural-language control:** inspect, load and visualize protein structures using English or Vietnamese prompts.
-- **Structural analysis:** explore mutations, ligand-binding environments, residue contacts and structure alignments.
-- **Reproducible outputs:** create publication-ready views and export PyMOL scripts and session files.
-- **Local-first design:** integrate PyMOL with Ollama-powered language models, with validated tools and execution safeguards.
-
-**🤝 Contributors and collaborators welcome!** I'm looking to connect with structural biologists, PyMOL users, Python developers and AI/agent-tooling enthusiasts. Whether you want to test scientific workflows, report a bug, suggest a feature, improve documentation or contribute code, your input can help shape the project.
-
-**[Explore the project](https://github.com/thanh727/pymol_copilot)** · **[Suggest ideas / report issues](https://github.com/thanh727/pymol_copilot/issues)** · **[Contribute a pull request](https://github.com/thanh727/pymol_copilot/pulls)**
-
-### SciRIC Open Beta
-
-SciRIC (Scientific Research and Innovation Center) develops open-source tools for reproducible research software, publication workflows, and scientific communication. Explore the [Open Beta ecosystem](https://github.com/thanh727/sciric-open-beta) for the published MIT packages, verified macOS releases, and contribution instructions.
-
-### 🌐 Public resources
-
-- **Website & writing:** [Genome Messages](https://genomessages.com/)
-- **Public GitHub repositories:** [Browse public repositories](https://github.com/thanh727?tab=repositories&type=public)
-
-### 🧰 Research & engineering toolkit
-
-| Domain | Methods and technologies |
-| :--- | :--- |
-| **Programming & data** | Python · R · SQL · Bash · Git |
-| **AI & quantitative analysis** | Machine learning · Statistical modeling · Data visualization |
-| **Computational biology** | Population genomics · Sequence analysis · Protein structure–function analysis |
-| **Research engineering** | Scientific workflows · Web applications · Reproducible pipelines |
-| **Experimental biology** | Molecular diagnostics · Assay development · Microbiology |
-
-### 🎯 What guides my work
-
-> **A useful scientific result should be interpretable, reproducible and translatable into action.**
-
-I enjoy projects that connect basic mechanisms to real-world applications, especially in **infectious diseases, antimicrobial resistance, One Health and computational diagnostics**.
-
-### 🤝 Connect & collaborate
-
-I'm interested in research collaborations, open-science tooling and interdisciplinary projects that bring **wet-lab biology and modern computation** together.
-
-**Website:** [Genome Messages](https://genomessages.com/) · **GitHub:** [@thanh727](https://github.com/thanh727)
-
-<div align="center">
-  <sub>From genomic evidence to biological understanding — and from understanding to useful tools.</sub>
-</div>
+I welcome research collaborations and feedback from people using these tools. To report a bug or suggest an improvement, open an issue in the relevant repository.
