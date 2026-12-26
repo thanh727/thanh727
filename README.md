@@ -22,8 +22,11 @@ SciRIC brings together open-source tools I use with Codex for research and scien
 
 ## Independent projects
 
-**[Secondary School Lecture Slide](https://github.com/thanh727/secondary-school-lecture-slide-public)** · Tài liệu tiếng Việt  
+**[Secondary School Lecture Slide](https://github.com/thanh727/secondary-school-lecture-slide-public)** · [v0.6.3](https://github.com/thanh727/secondary-school-lecture-slide-public/releases/tag/v0.6.3) · MIT
+
 A Codex plugin for lower secondary school teachers in Vietnam. Plan lessons across class periods, create editable PowerPoint slides and review them before teaching.
+
+Plugin Codex giúp giáo viên THCS lập kế hoạch từng tiết học, soạn slide PowerPoint có thể chỉnh sửa và rà soát bài giảng trước khi lên lớp.
 
 ## Collaborate
 
