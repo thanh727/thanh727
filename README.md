@@ -50,6 +50,10 @@ Developed for structural biologists, computational chemists and molecular resear
 
 **[Explore the project](https://github.com/thanh727/pymol_copilot)** · **[Suggest ideas / report issues](https://github.com/thanh727/pymol_copilot/issues)** · **[Contribute a pull request](https://github.com/thanh727/pymol_copilot/pulls)**
 
+### SciRIC Open Beta
+
+SciRIC (Scientific Research and Innovation Center) develops open-source tools for reproducible research software, publication workflows, and scientific communication. Explore the [Open Beta ecosystem](https://github.com/thanh727/sciric-open-beta) for the published MIT packages, verified macOS releases, and contribution instructions.
+
 ### 🌐 Public resources
 
 - **Website & writing:** [Genome Messages](https://genomessages.com/)
